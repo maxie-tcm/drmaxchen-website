@@ -1,0 +1,54 @@
+---
+layout: base.njk
+permalink: /
+---
+<section class="hero">
+    <div class="stack">
+      <p class="eyebrow">好懂的中醫・生活裡的中醫</p>
+      <h1>把中醫說清楚，<br>陪你照顧日常的身體</h1>
+      <p class="lead prose">腰痠背痛、胃酸逆流、經痛、反覆長痘，這些日常困擾常被一句「忍一下就好」帶過。我希望用聽得懂的方式說明身體發生了什麼，再和你一起討論適合的調理方向。</p>
+      <div class="btns"><a class="btn solid" href="/visit/">看診資訊</a><a class="btn" href="/articles/">閱讀衛教文章</a></div>
+    </div>
+    <div class="portrait"><img src="/images/doctor-portrait.jpg" width="880" height="1100" alt="陳襄禎中醫師穿著白袍，微笑托腮的照片"></div>
+  </section>
+
+  <section>
+    <p class="eyebrow">門診項目</p>
+    <h2 style="font-size:var(--step-3);margin-bottom:28px">常見的看診原因</h2>
+    <div class="grid">
+      <div class="item"><h3>針灸與疼痛</h3><p>上下背痛、五十肩、網球肘、三叉神經痛、中風後復健期等。</p><a class="more" href="/services/">了解更多</a></div>
+      <div class="item"><h3>腸胃與內科</h3><p>胃食道逆流、消化不良、久咳，以及癌症治療期間的調理。</p><a class="more" href="/services/">了解更多</a></div>
+      <div class="item"><h3>皮膚</h3><p>反覆發作的痤瘡，從作息、飲食與體質一起看。</p><a class="more" href="/services/">了解更多</a></div>
+      <div class="item"><h3>女性調理</h3><p>經痛、月經週期不規則、白帶等困擾。</p><a class="more" href="/services/">了解更多</a></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="eyebrow">衛教文章</p>
+    <h2 style="font-size:var(--step-3);margin-bottom:20px">診間常被問的問題</h2>
+    {% set items = collections.articles | limit(3) %}{% include "article-list.njk" %}
+    <p style="margin-top:16px"><a class="more" href="/articles/">看全部文章</a></p>
+  </section>
+
+  <section class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+    <div class="item"><p class="eyebrow" style="margin:0">自費特色</p><h3>浮針</h3><p>針對肌筋膜疼痛症，看診時先了解疼痛狀況，再評估是否適合。</p><a class="more" href="/selfpay/">了解更多</a></div>
+    <div class="item"><p class="eyebrow" style="margin:0">自費特色</p><h3>美顏針</h3><p>從整體調理的角度出發，追求自然、像自己的好氣色。看診前會先評估是否適合。</p><a class="more" href="/selfpay/">了解更多</a></div>
+    <div class="item"><p class="eyebrow" style="margin:0">自費特色</p><h3>小兒生長發育</h3><p>評估孩子的生長狀況、作息與體質，和家長一起討論照顧方向。</p><a class="more" href="/selfpay/">了解更多</a></div>
+  </section>
+
+  <section class="hero intro">
+    <div class="portrait" style="aspect-ratio:1">【待補】醫師生活照</div>
+    <div class="stack">
+      <p class="eyebrow">關於醫師</p>
+      <h2 style="font-size:var(--step-3)">我是陳襄禎</h2>
+      <p class="prose">我相信好的看診，是讓病人離開診間時更了解自己的身體。每次看診我會花時間問清楚狀況，說明我的判斷，也告訴你生活中可以怎麼配合。</p>
+      <a class="more" href="/about/">更多關於我</a>
+    </div>
+  </section>
+<script>
+// 舊版網址（例如 #visit）轉到新的頁面
+(function(){
+  const to={about:"about/",services:"services/",selfpay:"selfpay/",articles:"articles/",visit:"visit/","article-low-back-pain":"articles/low-back-pain/"}[location.hash.slice(1)];
+  if(to)location.replace(to);
+})();
+</script>

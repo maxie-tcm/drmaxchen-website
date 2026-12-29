@@ -1,0 +1,40 @@
+---
+layout: base.njk
+title: 看診資訊
+permalink: /visit/
+---
+<section class="stack">
+    <p class="eyebrow">看診資訊</p>
+    <h1 style="font-size:var(--step-3)">高雄・台中 門診</h1>
+    <p class="lead prose">一般門診適用健保，請攜帶健保卡。門診時段如有異動，以診所公告為準。</p>
+  </section>
+
+  <section class="clinics">
+  {% for c in site.clinics %}
+    <div class="clinic">
+      <h3>{{ c.city }}</h3>
+      <p>診所名稱：{{ c.name }}<br>地址：{{ c.address }}<br>電話：{{ c.phone }}</p>
+      <div class="table-wrap"><table class="hours"><tr><th></th><th>一</th><th>二</th><th>三</th><th>四</th><th>五</th><th>六</th></tr>
+      {% for slot, days in c.hours %}<tr><th>{{ slot }}</th>{% for d in days %}<td>{{ d }}</td>{% endfor %}</tr>{% endfor %}
+      </table></div>
+    </div>
+  {% endfor %}
+  </section>
+
+  <section>
+    <h2 style="font-size:var(--step-2);margin-bottom:24px">初診流程</h2>
+    <ol class="steps">
+      <li><b>掛號</b><span>現場或電話掛號，攜帶健保卡。</span></li>
+      <li><b>問診與四診</b><span>了解症狀、病史與生活習慣，並把脈、看舌。</span></li>
+      <li><b>說明與討論</b><span>說明判斷，討論針灸、中藥或其他調理方式。</span></li>
+      <li><b>治療與生活建議</b><span>進行治療，並給予日常可以配合的建議。</span></li>
+    </ol>
+  </section>
+
+  <section class="prose" style="max-width:40em">
+    <h2 style="font-size:var(--step-2);margin-bottom:8px">常見問題</h2>
+    <details><summary>第一次看中醫要準備什麼？</summary><p>請攜帶健保卡。如果正在服用其他藥物，或有近期的檢查報告，也請一起帶來，方便醫師了解你的狀況。</p></details>
+    <details><summary>針灸會痛嗎？</summary><p>下針時多數人會感到輕微的痠、脹或麻，每個人的感受不同。過程中如果不舒服，請隨時告訴醫師。</p></details>
+    <details><summary>中藥可以和西藥一起吃嗎？</summary><p>請在看診時告訴醫師你正在服用的藥物。一般會建議中西藥間隔服用，實際方式由醫師依你的狀況說明。</p></details>
+    <details><summary>需要預約嗎？</summary><p>{% for c in site.clinics %}{{ c.city }}：{{ c.booking }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p></details>
+  </section>

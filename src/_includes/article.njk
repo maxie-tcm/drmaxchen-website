@@ -1,0 +1,11 @@
+---
+layout: base.njk
+---
+<article class="post">
+  <p class="eyebrow">{{ category }}</p>
+  <h1>{{ title }}</h1>
+  <p class="meta">{{ site.doctorName }} 中醫師・{{ date | twDate }}</p>
+  {{ content | safe }}
+  <p class="note" style="margin-top:32px">本文為一般衛教資訊，不能取代醫師診察。每個人的狀況不同，如有不適，請由醫師評估。</p>
+  <p style="margin-top:24px"><a class="more" href="/articles/">回到文章列表</a></p>
+</article>

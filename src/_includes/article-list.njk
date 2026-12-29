@@ -1,0 +1,8 @@
+<ul class="articles"{% if listId %} id="{{ listId }}"{% endif %}>
+{% for a in items %}
+  <li data-cat="{{ a.data.category }}">
+  {% if a.data.published %}<a href="{{ a.url }}"><span class="cat">{{ a.data.category }}</span><span class="ttl">{{ a.data.title }}</span></a>
+  {% else %}<span class="t"><span class="cat">{{ a.data.category }}</span><span class="ttl">{{ a.data.title }}</span><span class="soon">撰寫中</span></span>{% endif %}
+  </li>
+{% endfor %}
+</ul>

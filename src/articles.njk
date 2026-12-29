@@ -1,0 +1,21 @@
+---
+layout: base.njk
+title: 衛教文章
+permalink: /articles/
+---
+<section class="stack">
+    <p class="eyebrow">衛教文章</p>
+    <h1 style="font-size:var(--step-3)">診間常被問的問題</h1>
+    <p class="lead prose">把看診時常被問到的問題整理成文章。文章內容是一般衛教說明，每個人的狀況不同，仍需由醫師評估。</p>
+  </section>
+  <div class="filters" id="filters" role="group" aria-label="文章分類"></div>
+  {% set items = collections.articles %}{% set listId = "all-articles" %}{% include "article-list.njk" %}
+<script>
+(function(){
+  const cats=["全部",...{{ categories | dump | safe }}];
+  const f=document.getElementById("filters"),all=document.getElementById("all-articles");
+  cats.forEach((c,i)=>{const b=document.createElement("button");b.type="button";b.textContent=c;b.setAttribute("aria-pressed",i===0);
+    b.onclick=()=>{f.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+      all.querySelectorAll("li").forEach(l=>l.hidden=!(c==="全部"||l.dataset.cat===c));};f.appendChild(b);});
+})();
+</script>

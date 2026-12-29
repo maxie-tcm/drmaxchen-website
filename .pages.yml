@@ -1,0 +1,76 @@
+# Pages CMS 後台設定（https://pagescms.org）
+media:
+  input: src/images
+  output: /images
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: articles
+    label: 衛教文章
+    type: collection
+    path: src/articles
+    filename: "{year}{month}{day}-{hour}{minute}{second}.md"
+    view:
+      fields: [title, category, published, date]
+      primary: title
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: 標題（用病人常問的一句話）
+        type: string
+        required: true
+      - name: category
+        label: 分類
+        type: select
+        options:
+          values: [針灸與疼痛, 腸胃與內科, 皮膚, 女性調理, 男性健康, 自費特色]
+        required: true
+      - name: date
+        label: 發布日期
+        type: date
+        required: true
+      - name: published
+        label: 發布（取消勾選則顯示「撰寫中」）
+        type: boolean
+        default: false
+      - name: description
+        label: 摘要（顯示在搜尋結果，約 60 字）
+        type: text
+      - name: body
+        label: 內文
+        type: rich-text
+
+  - name: site
+    label: 醫師與診所資料
+    type: file
+    path: src/_data/site.json
+    format: json
+    fields:
+      - { name: doctorName, label: 醫師姓名, type: string }
+      - { name: licenseNo, label: 中醫師證書字號, type: string }
+      - { name: lineId, label: LINE ID, type: string }
+      - { name: lineUrl, label: LINE 加好友連結, type: string }
+      - { name: instagramUrl, label: Instagram 連結, type: string }
+      - name: clinics
+        label: 診所
+        type: object
+        list: true
+        fields:
+          - { name: city, label: 城市, type: string }
+          - { name: name, label: 診所名稱, type: string }
+          - { name: address, label: 地址, type: string }
+          - { name: phone, label: 電話, type: string }
+          - { name: booking, label: 掛號方式, type: string }
+          - name: hours
+            label: 門診時段（週一到週六，有看診填「●」，沒有填「－」）
+            type: object
+            fields:
+              - { name: 早, label: 早診, type: string, list: true }
+              - { name: 午, label: 午診, type: string, list: true }
+              - { name: 晚, label: 晚診, type: string, list: true }
