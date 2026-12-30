@@ -125,3 +125,8 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0}
 img{max-width:100%;height:auto}
 [hidden]{display:none!important}
+
+/* 文章的編號清單（參考資料） */
+article.post ol{margin-top:14px;padding-left:1.5em;font-size:.88rem;color:var(--ink-soft);overflow-wrap:anywhere}
+article.post ol li+li{margin-top:6px}
+article.post h3{font-size:var(--step-1);margin-top:26px}
