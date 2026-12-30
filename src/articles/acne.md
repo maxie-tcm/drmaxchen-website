@@ -92,7 +92,7 @@ description: 粉刺、丘疹、結節、囊腫有什麼不同？說明各種痘�
 
 1. Keri JE. [Acne Vulgaris](https://www.merckmanuals.com/professional/dermatologic-disorders/acne-and-related-disorders/acne-vulgaris). Merck Manual Professional Version（默克診療手冊），2026.
 2. Reynolds RV, et al. [Guidelines of care for the management of acne vulgaris](https://doi.org/10.1016/j.jaad.2023.12.017). J Am Acad Dermatol, 2024.
-3. 林于娟（中國醫藥大學附設醫院台北分院中醫師）。[痘痘的中醫分型與治療](https://www.commonhealth.com.tw/blog/4387)。康健雜誌專欄，2022。
+3. 林于娟（中國醫藥大學附設醫院台北分院中醫師）。[惱人的痘痘大爆發，怎麼辦？](https://www.commonhealth.com.tw/blog/4387)。康健雜誌專欄，2022。
 4. 李采珍、蔡金川、洪裕強。[以實證研究及相關文獻探析痤瘡之中醫「辨體」「辨病」「辨證」治療觀](https://lawdata.com.tw/tw/detail.aspx?no=272862)。中醫藥研究論叢，2016；19(2)：75–87。
 5. Meixiong J, et al. [Diet and acne: A systematic review](https://doi.org/10.1016/j.jdin.2022.02.012). JAAD Int, 2022.
 6. 食品藥物管理署。[安心對抗青春痘「藥」這樣用！](https://www.mohw.gov.tw/cp-16-82066-1.html) 2025。
