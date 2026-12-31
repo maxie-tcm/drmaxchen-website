@@ -39,11 +39,9 @@ description: 吃飽就火燒心、半夜被酸水嗆醒？整理胃食道逆流�
 
 國內一項研究觀察 50 位患者，最常見的類型是「肝鬱化熱」，其次是「脾虛胃熱」和「肝胃不和」 [3]。換成生活中的說法，就是壓力大時容易發作、吃得不規律時容易發作，或兩者都有。看診時會依照這些線索，討論適合的調理方式。
 
-## 針灸有幫助嗎？
+## 正在吃胃藥，可以看中醫嗎？
 
-2025 年一篇統合分析整理了 12 個研究，發現針灸可能減輕症狀，但在整體症狀的改善上不如胃藥（氫離子幫浦阻斷劑），證據品質也偏低。作者不建議單獨用針灸作為主要治療 [4]。
-
-如果你正在吃胃藥，**請不要自行停藥**。想減藥時，先和開藥的醫師討論，再安排怎麼搭配中醫調理。
+可以，但**請不要自行停藥**。想減藥時，先和開藥的醫師討論，再安排怎麼搭配中醫調理。
 
 ## 看診前可以準備什麼？
 
@@ -56,4 +54,3 @@ description: 吃飽就火燒心、半夜被酸水嗆醒？整理胃食道逆流�
 1. Katz PO, et al. [ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease](https://pubmed.ncbi.nlm.nih.gov/34807007/). Am J Gastroenterol, 2022.
 2. 蕭鈞元、洪裕強、蔡金川。[胃食道逆流之中醫證治探析](https://www.airitilibrary.com/Article/Detail/18186076-201506-201507160001-201507160001-1-8)。中醫內科醫學雜誌，2015；13(1)：1–8。
 3. 鄭振鴻。[胃食道逆流在舌診上之探討](https://www.mohw.gov.tw/dl-28829-b0ed89f2-564b-4743-aed1-79eadf9eec29.html)。中醫藥年報，2007；25(5)：559–586。
-4. Yin J, et al. [Does Manual Acupuncture Improve Gastroesophageal Reflux Disease Symptoms?](https://doi.org/10.1159/000544956) Complement Med Res, 2025.

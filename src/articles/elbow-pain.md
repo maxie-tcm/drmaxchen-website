@@ -34,8 +34,6 @@ description: 擰毛巾、提鍋子、滑手機時手肘痛，是網球肘還是�
 
 看診時會了解你的工作和慣用動作，檢查壓痛的位置和用力時的疼痛，也會確認問題是不是來自頸部或神經，再討論是否適合針灸。
 
-《中醫傷科實證臨床治療指引》提到，網球肘初期可採用離心運動配合徒手治療，疼痛明顯時可考慮以針灸輔助 [2]。一篇整理 10 個試驗、796 位網球肘患者的統合分析發現，針灸組的疼痛分數低於藥物組；但和假針灸相比，差異並不明確，而且納入的研究品質不高 [4]。高爾夫球肘的針灸研究則更少。
-
 ## 日常可以怎麼減輕負擔？
 
 - 提東西時掌心朝上，用整隻手臂靠近身體出力，少用手指勾提
@@ -49,4 +47,3 @@ description: 擰毛巾、提鍋子、滑手機時手肘痛，是網球肘還是�
 1. Buchanan BK, Varacallo MA. [Lateral Epicondylitis (Tennis Elbow)](https://www.ncbi.nlm.nih.gov/books/NBK431092/). StatPearls（美國國家醫學圖書館線上教科書）.
 2. 衛生福利部編印，林昭庚主編。[《中醫傷科實證臨床治療指引》](https://www.mohw.gov.tw/dl-99495-e624b6af-2224-4588-bbe8-96e70a02f7f0.html)，肱骨外上髁炎、肱骨內上髁炎章，2025。
 3. Barco R, Antuña SA. [Medial elbow pain](https://doi.org/10.1302/2058-5241.2.160006). EFORT Open Rev, 2017.
-4. Zhou Y, et al. [Effectiveness of Acupuncture for Lateral Epicondylitis](https://doi.org/10.1155/2020/8506591). Pain Res Manag, 2020.

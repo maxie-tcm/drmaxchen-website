@@ -3,7 +3,7 @@ title: 經痛很嚴重，只能忍嗎？
 category: 女性調理
 date: 2026-11-10
 published: false
-description: 每個月都要靠止痛藥撐過去？了解什麼樣的經痛要先檢查、止痛藥怎麼用，以及針灸和中藥目前的研究結果。
+description: 每個月都要靠止痛藥撐過去？了解什麼樣的經痛要先檢查、止痛藥怎麼用，以及中醫怎麼看經痛。
 ---
 
 有些人經痛時只要熱敷就好，有些人卻痛到請假、嘔吐、冒冷汗。經痛很常見，但不代表只能忍。先分辨是哪一種經痛，才知道該怎麼處理。
@@ -42,11 +42,6 @@ description: 每個月都要靠止痛藥撐過去？了解什麼樣的經痛要�
 
 看診時會問痛的時間、位置、性質，以及經血的顏色和血塊，再判斷屬於哪一種，或兩種都有。
 
-## 針灸和中藥有研究依據嗎？
-
-- **針灸**：《針灸實證臨床治療指引》收錄了痛經，並提出針灸治療的建議 [3]。2016 年的 Cochrane 回顧發現，多數研究中針灸組的疼痛分數低於止痛藥組，但和假針灸相比，結果不一致，證據品質偏低 [4]。
-- **中藥**：另一篇 Cochrane 回顧整理了 39 個試驗、3,475 位女性，認為中藥治療原發性經痛的結果有希望，但研究品質不佳，還需要更好的試驗 [5]。
-
 ## 日常可以怎麼做？
 
 - 熱敷下腹部，溫度以舒服為準，避免低溫燙傷
@@ -59,6 +54,3 @@ description: 每個月都要靠止痛藥撐過去？了解什麼樣的經痛要�
 
 1. McKenna KA, Fogleman CD. [Dysmenorrhea](https://www.aafp.org/pubs/afp/issues/2021/0800/p164.html). Am Fam Physician, 2021.
 2. 洪怡錂。[妳的「好朋友」和好～從中醫理論了解經痛](https://www.cgmh.org.tw/cgmn/cgmn_file/2010010.pdf)。高雄長庚中醫婦兒科衛教文章，41 卷 11 期。
-3. 衛生福利部中醫藥司委託，中國醫藥大學執行，林昭庚計畫主持。[《針灸實證臨床治療指引》](https://www.mohw.gov.tw/dl-99494-bfb3dac9-4bf1-4848-82a7-4c0cac7611c0.html)，2022。
-4. Smith CA, et al. [Acupuncture for dysmenorrhoea](https://doi.org/10.1002/14651858.CD007854.pub3). Cochrane Database Syst Rev, 2016.
-5. Zhu X, et al. [Chinese herbal medicine for primary dysmenorrhoea](https://doi.org/10.1002/14651858.CD005288.pub3). Cochrane Database Syst Rev, 2008.

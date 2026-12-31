@@ -36,14 +36,7 @@ description: 早洩、勃起困難不好意思開口？說明常見原因、為�
 
 中醫不會只看「腎」。看診時會了解睡眠、壓力、飲食、排尿、手腳冷熱和過去病史，再判斷比較偏向腎虛、肝鬱、心脾兩虛，或濕熱等類型。同樣的症狀，不同的人調理方向可能完全不同。
 
-## 針灸有研究依據嗎？
-
-目前的研究不多，結論也比較保守：
-
-- **早洩**：一篇 2023 年的統合分析整理了 7 個試驗、603 位男性。針灸的結果優於假針灸，但沒有優於常用的西藥；和其他治療合併時，可能有額外幫助。整體證據品質低 [4]。
-- **勃起困難**：一篇系統性回顧只找到 3 個小型試驗，作者認為證據不足以證明針灸單獨使用的效果 [5]。
-
-因此比較合適的做法，是先確認原因，再討論中醫、泌尿科或心理諮商怎麼搭配。
+建議先確認原因，再討論中醫、泌尿科或心理諮商怎麼搭配。
 
 ## 請小心來路不明的壯陽產品
 
@@ -61,5 +54,3 @@ description: 早洩、勃起困難不好意思開口？說明常見原因、為�
 1. 陳威傑、許航甄、莊筱梅。[中醫治療勃起功能障礙病例報告與文獻探討](https://doi.org/10.6516/TJTCM.201903_22%281%29.0012)。中醫藥研究論叢，2019；22(1)：135–142。
 2. [European Association of Urology Guidelines on Sexual and Reproductive Health—2021 Update: Male Sexual Dysfunction](https://doi.org/10.1016/j.eururo.2021.06.007). Eur Urol, 2021.
 3. Corona G. [Erectile dysfunction and premature ejaculation: a continuum movens supporting couple sexual dysfunction](https://doi.org/10.1007/s40618-022-01793-8). J Endocrinol Invest, 2022.
-4. Zhang H, et al. [Acupuncture for premature ejaculation: a systematic review and meta-analysis](https://doi.org/10.1093/sexmed/qfad034). Sex Med, 2023.
-5. Cui X, et al. [Acupuncture for Erectile Dysfunction: A Systematic Review](https://doi.org/10.1155/2016/2171923). 2016.

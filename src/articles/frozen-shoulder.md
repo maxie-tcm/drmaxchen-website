@@ -38,11 +38,9 @@ description: 手舉不高、扣不到內衣、晚上痛醒，就是五十肩嗎�
 
 看診時會先確認活動角度和疼痛的位置，了解目前在哪個階段，以及有沒有糖尿病等相關疾病，再討論是否適合針灸或中藥，並提醒每個階段適合的活動方式。
 
-《針灸實證臨床治療指引》收錄了五十肩，並提出針灸治療的建議 [3]。國內學者參與的一篇統合分析，整理了 13 個試驗、966 位患者，發現針灸可能在短中期減輕疼痛、改善部分肩膀功能；不過作者也說明，整體證據品質非常低，還需要更好的研究 [4]。
-
 ## 在家可以怎麼活動？
 
-常見的居家運動有 [5]：
+常見的居家運動有 [3]：
 
 - **鐘擺運動**：身體前傾，手自然下垂，輕輕前後、左右擺動
 - **爬牆運動**：面對牆壁，手指慢慢往上爬到有緊繃感的位置，停幾秒再放下
@@ -54,6 +52,4 @@ description: 手舉不高、扣不到內衣、晚上痛醒，就是五十肩嗎�
 
 1. 衛生福利部編印，林昭庚主編。[《中醫傷科實證臨床治療指引》](https://www.mohw.gov.tw/dl-99495-e624b6af-2224-4588-bbe8-96e70a02f7f0.html)，沾黏性肩關節囊炎章，2025。
 2. [Adhesive Capsulitis](https://www.ncbi.nlm.nih.gov/books/NBK532955/). StatPearls（美國國家醫學圖書館線上教科書）.
-3. 衛生福利部中醫藥司委託，中國醫藥大學執行，林昭庚計畫主持。[《針灸實證臨床治療指引》](https://www.mohw.gov.tw/dl-99494-bfb3dac9-4bf1-4848-82a7-4c0cac7611c0.html)，2022。
-4. Ben-Arie E, et al. [The Effectiveness of Acupuncture in the Treatment of Frozen Shoulder](https://doi.org/10.1155/2020/9790470). Evid Based Complement Alternat Med, 2020.
-5. 呂孔文。[五十肩衛教](https://cmuh.cmu.edu.tw/FileUploads/Brand/h_026.pdf)。中國醫藥大學附設醫院針灸科。
+3. 呂孔文。[五十肩衛教](https://cmuh.cmu.edu.tw/FileUploads/Brand/h_026.pdf)。中國醫藥大學附設醫院針灸科。

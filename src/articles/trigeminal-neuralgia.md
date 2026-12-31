@@ -3,7 +3,7 @@ title: 臉突然像電到一樣痛，是三叉神經痛嗎？
 category: 針灸與疼痛
 date: 2026-11-16
 published: false
-description: 刷牙、洗臉、吹到風，臉就像被電到一樣痛？認識三叉神經痛的特徵、為什麼要先看神經內科，以及針灸目前的研究結果。
+description: 刷牙、洗臉、吹到風，臉就像被電到一樣痛？認識三叉神經痛的特徵、為什麼要先看神經內科，以及針灸可以怎麼搭配。
 ---
 
 洗臉、刷牙、講話，甚至一陣風吹過，半邊臉就突然像被電到。痛幾秒就停，過一會兒又來。這種痛很像三叉神經痛，也常被誤以為是牙痛。
@@ -39,9 +39,7 @@ description: 刷牙、洗臉、吹到風，臉就像被電到一樣痛？認識�
 
 ## 針灸可以怎麼搭配？
 
-一篇 2024 年的研究回顧了 13 篇系統性回顧，各篇的結論都偏向支持針灸。但作者提醒，這些研究的品質普遍偏低，解讀時要保守 [4]。
-
-因此比較合適的做法，是在神經內科確認診斷、接受治療的同時，再討論是否搭配針灸。**請不要自行停藥或減藥**，任何調整都要先和開藥的醫師討論。
+比較合適的做法，是在神經內科確認診斷、接受治療的同時，再討論是否搭配針灸。**請不要自行停藥或減藥**，任何調整都要先和開藥的醫師討論。
 
 ## 日常可以怎麼做？
 
@@ -55,4 +53,3 @@ description: 刷牙、洗臉、吹到風，臉就像被電到一樣痛？認識�
 1. Chong MS, Bahra A, Zakrzewska JM. [Guidelines for the management of trigeminal neuralgia](https://doi.org/10.3949/ccjm.90a.22052). Cleve Clin J Med, 2023.
 2. 方建喨。[原發性三叉神經痛的中醫治療](https://doi.org/10.29810/SJTTCM.200908.0002)。臺灣中醫科學雜誌，2009；4(1)：7–13。
 3. 衛生福利部。[Carbamazepine 用藥安全與 HLA-B*1502 基因檢測說明](https://www.mohw.gov.tw/cp-16-26492-1.html)，2010。
-4. He H, et al. [The efficacy of acupuncture for trigeminal neuralgia: an overview of systematic reviews](https://doi.org/10.3389/fneur.2024.1375587). Front Neurol, 2024.

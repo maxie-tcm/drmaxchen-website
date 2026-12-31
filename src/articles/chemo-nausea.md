@@ -3,7 +3,7 @@ title: 很怕化療後吐不停，可以找中醫幫忙嗎？
 category: 腸胃與內科
 date: 2026-11-12
 published: false
-description: 化療前很擔心噁心嘔吐？先了解止吐藥怎麼用，再看針灸目前的研究結果、哪些情況不適合，以及看中醫前要準備什麼。
+description: 化療前很擔心噁心嘔吐？先了解止吐藥怎麼用，再了解針灸可以怎麼搭配、哪些情況不適合，以及看中醫前要準備什麼。
 ---
 
 「聽說化療會一直吐，我真的很怕。」這是很多人在治療開始前最擔心的事。好消息是，現在預防噁心嘔吐的藥物比過去進步很多，也有一些方法可以搭配。
@@ -14,22 +14,13 @@ description: 化療前很擔心噁心嘔吐？先了解止吐藥怎麼用，再�
 
 如果上一次化療後還是很不舒服，請在下次治療前告訴醫師，讓醫師調整止吐藥。有些人還沒開始打藥，一走進醫院就想吐，這稱為「預期性噁心嘔吐」，也可以提出來討論。
 
-## 針灸可以幫忙嗎？
+## 可以搭配針灸嗎？
 
-2023 年國際癌症支持性照護學會與歐洲腫瘤醫學會的止吐指引提到，在標準止吐藥之外，可以考慮搭配針灸或電針，特別是針對化療後的急性嘔吐；但也說明效果可能較短暫 [1]。
-
-研究結果還有不確定的地方。一篇 2023 年的統合分析整理了 38 個試驗、2,503 位患者 [2]：
-
-- 一般照護再加上針灸，可能讓更多人完全沒有嘔吐
-- 對「噁心」的感覺，沒有看到明顯幫助
-- 和假針灸相比，沒有看到差異
-- 整體證據品質偏低
-
-所以針灸的角色是**搭配止吐藥，不是取代止吐藥**。
+可以和醫療團隊討論。針灸的角色是**搭配止吐藥，不是取代止吐藥**，請繼續依指示使用止吐藥。
 
 ## 哪些情況不適合馬上針灸？
 
-化療期間身體狀況變化快，針灸前要先確認近期的抽血報告。下面的情況要先和腫瘤科醫師討論，可能需要延後或調整 [3]：
+化療期間身體狀況變化快，針灸前要先確認近期的抽血報告。下面的情況要先和腫瘤科醫師討論，可能需要延後或調整 [1]：
 
 - 白血球（特別是嗜中性球）過低，感染風險較高
 - 血小板過低，或正在使用抗凝血藥
@@ -61,6 +52,4 @@ description: 化療前很擔心噁心嘔吐？先了解止吐藥怎麼用，再�
 
 ## 參考資料
 
-1. Herrstedt J, et al. [2023 MASCC and ESMO guideline update for the prevention of chemotherapy- and radiotherapy-induced nausea and vomiting](https://doi.org/10.1016/j.esmoop.2023.102195). ESMO Open, 2024.
-2. Yan Y, et al. [Acupuncture for the prevention of chemotherapy-induced nausea and vomiting in cancer patients](https://doi.org/10.1002/cam4.5962). Cancer Med, 2023.
-3. de Valois B, et al. [Acupuncture in cancer care: recommendations for safe practice](https://doi.org/10.1007/s00520-024-08386-6). Support Care Cancer, 2024.
+1. de Valois B, et al. [Acupuncture in cancer care: recommendations for safe practice](https://doi.org/10.1007/s00520-024-08386-6). Support Care Cancer, 2024.

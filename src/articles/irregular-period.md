@@ -46,11 +46,9 @@ description: 月經每次差幾天才算不規則？說明正常週期的範圍�
 
 看診時除了問月經，也會問睡眠、情緒、飲食、體重變化和過去的檢查。中醫婦科的訓練教材也強調，處理月經延後時，要先排除懷孕，並留意泌乳激素過高、多囊性卵巢和甲狀腺問題 [2]。
 
-## 針灸和中藥有研究依據嗎？
+## 看中醫之前要先檢查嗎？
 
-以常見的多囊性卵巢症候群來說，2019 年的 Cochrane 回顧發現，針灸和假針灸相比，在懷孕率和活產率上沒有明顯差異；有些小型研究觀察到月經較規律，但人數少，證據品質低 [3]。
-
-所以中醫調理前，建議先弄清楚月經不規則的原因。若需要荷爾蒙治療或其他處理，中醫可以在旁配合，不要自行停藥。
+建議先弄清楚月經不規則的原因。若需要荷爾蒙治療或其他處理，中醫可以在旁配合，不要自行停藥。
 
 ## 可以自己吃四物湯調經嗎？
 
@@ -68,4 +66,3 @@ description: 月經每次差幾天才算不規則？說明正常週期的範圍�
 
 1. Jain V, Munro MG, Critchley HOD. [Contemporary evaluation of women and girls with abnormal uterine bleeding: FIGO Systems 1 and 2](https://doi.org/10.1002/ijgo.14946). Int J Gynaecol Obstet, 2023.
 2. 衛生福利部網站公開之中醫專科醫師訓練教案。[中醫婦科「月經後期」](https://www.mohw.gov.tw/dl-101700-935f03bd-6ac4-4e96-8b4d-b646b21215ff.html)，2021。
-3. Lim CED, et al. [Acupuncture for polycystic ovarian syndrome](https://doi.org/10.1002/14651858.CD007689.pub4). Cochrane Database Syst Rev, 2019.
