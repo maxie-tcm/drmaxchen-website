@@ -3,7 +3,7 @@ title: 下背痛一直好不了，該怎麼辦？
 category: 針灸與疼痛
 date: 2026-11-19
 published: true
-description: 下背痛為什麼反覆發作？哪些情況要先就醫？針灸有哪些研究依據？整理診間常被問到的問題與日常保養建議。
+description: 下背痛為什麼反覆發作？哪些情況要先就醫？整理診間常被問到的問題與日常保養建議。
 ---
 
 下背痛是門診最常見的問題之一。很多人以為休息幾天就好，結果痛了好幾個月，坐久了痛、彎腰也痛。這篇整理幾個常被問到的問題。
@@ -28,24 +28,13 @@ description: 下背痛為什麼反覆發作？哪些情況要先就醫？針灸�
 
 中醫把腰背痛歸在「腰痛」的範圍。看診時會了解疼痛的位置、性質（痠、脹、刺痛）、什麼時候比較嚴重，以及睡眠、飲食與工作型態，再評估是否適合針灸或中藥調理。
 
-## 針灸對下背痛有研究依據嗎？
-
-有，但結果需要持平地看。
-
-- 衛生福利部委託編撰的《針灸實證臨床治療指引》收錄了下背痛，並提出針灸治療的建議 [1]。
-- 2020 年一篇 Cochrane 回顧整理了 33 個試驗、8,270 位慢性下背痛患者。和沒有治療相比，針灸後短期的疼痛和功能有改善；但和「假針灸」相比，差異很小，未達到臨床上有意義的程度 [2]。
-
-所以針灸可以是選項之一，但不適合只靠針灸。世界衛生組織 2023 年的指引，也把衛教與運動列為慢性下背痛照護的重要部分 [3]。
-
 ## 日常生活可以怎麼做？
 
 - 久坐時，每隔一段時間（例如 40 到 50 分鐘）起身走動幾分鐘
 - 搬東西時先蹲下，讓東西靠近身體再起身
 - 在疼痛允許的範圍內維持活動，不要長期完全臥床
-- 找一種能持續的運動，例如快走或肌力訓練，從輕量開始
+- 找一種能持續的運動，例如快走或肌力訓練，從輕量開始。世界衛生組織的指引也建議慢性下背痛患者運動 [1]
 
 ## 參考資料
 
-1. 衛生福利部中醫藥司委託，中國醫藥大學執行，林昭庚計畫主持。[《針灸實證臨床治療指引》](https://www.mohw.gov.tw/dl-99494-bfb3dac9-4bf1-4848-82a7-4c0cac7611c0.html)，2022。
-2. Mu J, et al. [Acupuncture for chronic nonspecific low back pain](https://doi.org/10.1002/14651858.CD013814). Cochrane Database Syst Rev, 2020.
-3. World Health Organization. [WHO guideline for non-surgical management of chronic primary low back pain in adults](https://www.who.int/news/item/07-12-2023-who-releases-guidelines-on-chronic-low-back-pain). 2023.
+1. World Health Organization. [WHO guideline for non-surgical management of chronic primary low back pain in adults](https://www.who.int/news/item/07-12-2023-who-releases-guidelines-on-chronic-low-back-pain). 2023.
